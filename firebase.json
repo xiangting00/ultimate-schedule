@@ -1,1 +1,14 @@
-{"hosting": {"public": ".", "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]}}
+{
+  "hosting": {
+    "site": "ko-series-schedule",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "firestore.rules",
+      "README.md",
+      "download",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
